@@ -1,0 +1,6 @@
+import AlgebraicGeometry.Resolution.MainTheorem
+
+#check @Hironaka.strongResolutionOfSingularitiesCharZeroRelDim_holds
+#check @Hironaka.weakResolutionOfSingularitiesCharZero_holds
+#print axioms Hironaka.strongResolutionOfSingularitiesCharZeroRelDim_holds
+#print axioms Hironaka.weakResolutionOfSingularitiesCharZero_holds

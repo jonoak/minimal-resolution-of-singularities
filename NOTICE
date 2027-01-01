@@ -1,0 +1,15 @@
+minimal-resolution-of-singularities
+
+This product includes Lean source code extracted from constantterm/gln,
+commit 9924a353b78b2920c20fdf585ae0e302d6206451, licensed under the
+Apache License, Version 2.0. See the LICENSE file for the license text.
+
+The extracted code is the transitive import closure of
+AlgebraicGeometry.Resolution.MainTheorem (498 files, 150,140 lines).
+
+Changes from the source repository: of its Lean sources, only this import
+closure is included; documentation and verification files were added.
+In lakefile.toml, every lean_lib and its options are unchanged; defaultTargets
+was changed and a VerifySlice library was appended.
+
+This package depends on Mathlib, which is not redistributed here.
