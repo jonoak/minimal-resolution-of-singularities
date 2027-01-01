@@ -2,6 +2,8 @@
 
 A Lean 4 proof of Hironaka's Resolution of Singularities in characteristic zero, as a standalone package: 498 files, 150,140 lines, with Mathlib as the only external import.
 
+**Video walkthrough (21 min):** [We Opened the 18-Million-Line Riemann Hypothesis Proof](https://youtu.be/dQ7SHth0qjs) on Folded Vector.
+
 Extracted from `constantterm/gln`, commit `9924a353b78b2920c20fdf585ae0e302d6206451`. Apache 2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Headline theorems
